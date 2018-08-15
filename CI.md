@@ -21,6 +21,7 @@ git push --set-upstream origin feature/[name]
 6) DSpace is automaticly build on gull. Test that everything works.
 7) Post your changes to `master`.
 ```
+TODO THIS & ORIGIN UP TO DATE
 git checkout master
 git merge develop
 ```
