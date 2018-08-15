@@ -9,7 +9,12 @@ git remote add UKUK-Repository-Dept https://github.com/UKUK-Repository-Dept/ukuk
 
 ## Workflow
 1) Developers issues are at [github](https://github.com/UKUK-Repository-Dept/ukuk-dspace/issues). Hi scale issues and helpdesk in [redmine](https://is.cuni.cz/redmine-isuk/projects/dspace-general).
-2) Create branch in your own fork an prepare commits.
+2) Create branch in your own fork an prepare commits. 
+```
+git checkout -b feature/[name]
+... make the feature and commit
+git push --set-upstream origin feature/[name]
+```
 3) Select `create pull request` in your github repo page. Use defalout branch `develop`.
 4) Ask for review if change is not trivial.
 5) In this repo accept pull request. This in possible only if all travis test pass.
