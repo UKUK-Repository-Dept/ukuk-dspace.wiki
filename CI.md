@@ -22,17 +22,17 @@ git checkout develop
 git rebase UKUK-Repository-Dept/develop
 git push
 ```
-2) Create branch in your own fork an prepare commits. 
+3) Create branch in your own fork an prepare commits. 
 ```
 git checkout -b feature/[name]
 ... make the feature and commit
 git push --set-upstream origin feature/[name]
 ```
-3) Select `compare & pull request` in your github repo page. Use defalout branch `develop`.
-4) Ask for review if change is not trivial.
-5) In this repo accept pull request. This in possible only if all travis test pass.
-6) DSpace is automaticly build on gull. Test that everything works.
-7) Post your changes to `master`. [Detailed instruction](https://github.com/geodynamics/specfem3d/wiki/Merging-Development-Branches-into-Master)
+4) Select `compare & pull request` in your github repo page. Use defalout branch `develop`.
+5) Ask for review if change is not trivial.
+6) In this repo accept pull request. This in possible only if all travis test pass.
+7) DSpace is automaticly build on gull. Test that everything works.
+8) Post your changes to `master`. [Detailed instruction](https://github.com/geodynamics/specfem3d/wiki/Merging-Development-Branches-into-Master)
 ```
 git checkout --track UKUK-Repository-Dept/master
 git merge UKUK-Repository-Dept/develop
