@@ -28,9 +28,9 @@ git checkout -b feature/[name]
 ... make the feature and commit
 git push --set-upstream origin feature/[name]
 ```
-4) Select `compare & pull request` in your github repo page. Use defalout branch `develop`.
+4) Select "compare & pull request" in your github repo page.
 5) Ask for review if change is not trivial.
-6) In this repo accept pull request. This in possible only if all travis test pass.
+6) In `UKUK-Repository-Dept/ukuk-dspace` repo accept pull request. This is possible only if all travis tests pass.
 7) DSpace is automaticly build on gull. Test that everything works.
 8) Post your changes to `master`. [Detailed instruction](https://github.com/geodynamics/specfem3d/wiki/Merging-Development-Branches-into-Master)
 ```
