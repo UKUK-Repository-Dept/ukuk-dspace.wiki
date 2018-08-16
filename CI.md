@@ -14,7 +14,12 @@ git log --abbrev-commit --pretty=oneline
 ```
 [github graph](https://github.com/UKUK-Repository-Dept/ukuk-dspace/network)
 1) Developers issues are at [github](https://github.com/UKUK-Repository-Dept/ukuk-dspace/issues). Hi scale issues and helpdesk in [redmine](https://is.cuni.cz/redmine-isuk/projects/dspace-general).
-2) TODO fetch
+2) Your develop branch should be up to date.
+```
+git checkout develop
+git rebase UKUK-Repository-Dept/develop
+git push
+```
 2) Create branch in your own fork an prepare commits. 
 ```
 git checkout -b feature/[name]
