@@ -8,11 +8,13 @@ git remote add UKUK-Repository-Dept git@github.com:UKUK-Repository-Dept/ukuk-dsp
 
 
 ## Workflow
-Check your status any time possible:
+
+Check your git graph at [github](https://github.com/UKUK-Repository-Dept/ukuk-dspace/network) or localy:
 ```
 git log --abbrev-commit --pretty=oneline
 ```
-[github graph](https://github.com/UKUK-Repository-Dept/ukuk-dspace/network)
+
+
 1) Developers issues are at [github](https://github.com/UKUK-Repository-Dept/ukuk-dspace/issues). Hi scale issues and helpdesk in [redmine](https://is.cuni.cz/redmine-isuk/projects/dspace-general).
 2) Your develop branch should be up to date.
 ```
