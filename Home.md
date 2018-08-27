@@ -1,2 +1,2 @@
-[continous integration](CI)
-[localhost install](install)
+* [continous integration](CI)
+* [localhost install](install)
