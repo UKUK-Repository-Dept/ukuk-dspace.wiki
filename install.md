@@ -24,3 +24,4 @@ sudo systemctl start postgresql
 sudo systemctl enable postgresql
 ```
 add `host dspace dspace 127.0.0.1 255.255.255.255 md5` to `/var/lib/pgsql/data/pg_hba.conf` before `all`
+uncoment `listen_addresses = 'localhost'` in `/var/lib/pgsql/data/postgresql.conf`
