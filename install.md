@@ -12,7 +12,7 @@ chown [user] dspace.build/
 ### Sources
 Copy git data to `dspace.build` and config file:
 ```
-scp [user]@gull.is.cuni.cz:/opt/dspace.build/dspace.cfg /opt/dspace.build
+scp [user]@[server]:[dspace_source]/dspace.cfg [dspace]/dspace.build
 ```
 
 ### Install dependences 
@@ -37,7 +37,7 @@ sudo systemctl enable postgresql
 sudo -u postgres psql
 CREATE USER dspace WITH PASSWORD 'secret';
 ```
-password is writen in `dspace.cfn`.
+password is writen in `dspace.cfg`.
 
 ## Create database:
 ```
