@@ -1,7 +1,7 @@
 # Detailed istallation guide on Fedora
 
 basesed on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+DSpace#InstallingDSpace-InstallationInstructions)
-### prepare folders
+### Prepare folders
 As root: 
 ```
 mkdir /[dspace]/
