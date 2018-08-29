@@ -48,4 +48,7 @@ createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
 TODO copy data from test server
 
 ### tomcat
-export TOMCAT_USER=dspace
+
+`export TOMCAT_USER=dspace`
+
+To `/etc/tomcat/tomcat.conf` add row `JAVA_OPTS="-Xmx512M -Xms64M -Dfile.encoding=UTF-8`
