@@ -8,8 +8,8 @@ sudo useradd -r -s /bin/false USERNAME
 usermod -d /opt/dspace -m dspace
 mkdir /opt/dspace/
 mkdir /opt/dspace.build/
-chown dspace /opt/dspace
-chown dspace /opt/dspace.build/
+chown dspace:tomcat /opt/dspace
+chown dspace:tomcat /opt/dspace.build/
 ```
 ### Sources
 Copy git data to `dspace.build` and config file:
