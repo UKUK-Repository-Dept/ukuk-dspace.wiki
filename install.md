@@ -12,7 +12,7 @@ chown [user] dspace.build/
 ### Sources
 Copy git data to `dspace.build` and config file:
 ```
-scp [user]@gull.is.cuni.cz:/opt/dspace.build/dspace.cfg /opt/dspace.buid
+scp [user]@gull.is.cuni.cz:/opt/dspace.build/dspace.cfg /opt/dspace.build
 ```
 
 ### Install dependences 
