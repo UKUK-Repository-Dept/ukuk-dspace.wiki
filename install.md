@@ -45,6 +45,6 @@ sudo su postgres
 createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
 ```
 
-TODO copy data from gull
+TODO copy data from test server
 
 ### tomcat
