@@ -4,10 +4,12 @@ basesed on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing
 ### Prepare folders
 As root: 
 ```
+sudo useradd -r -s /bin/false USERNAME
+usermod -d /opt/dspace -m dspace
 mkdir /[dspace]/
 mkdir /[dspace_source]/
-chown [user] [dspace]
-chown [user] [dspace.build]/
+chown dspace [dspace]
+chown dspace [dspace.build]/
 ```
 ### Sources
 Copy git data to `dspace.build` and config file:
