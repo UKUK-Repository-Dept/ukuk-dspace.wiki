@@ -48,3 +48,4 @@ createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
 TODO copy data from test server
 
 ### tomcat
+export TOMCAT_USER=dspace
