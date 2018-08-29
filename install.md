@@ -17,7 +17,7 @@ scp [user]@gull.is.cuni.cz:/opt/dspace.build/dspace.cfg /opt/dspace.buid
 
 ### Install dependences 
 ```
-sudo dnf in maven ant postresql-server
+sudo dnf in maven ant postresql-server tomcat
 ```
 
 ## Database
