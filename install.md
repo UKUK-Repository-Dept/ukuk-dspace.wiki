@@ -27,9 +27,9 @@ sudo systemctl enable postgresql
 ```
 * add `host dspace dspace 127.0.0.1 255.255.255.255 md5` to `/var/lib/pgsql/data/pg_hba.conf` before `all`
 * uncoment `listen_addresses = 'localhost'` in `/var/lib/pgsql/data/postgresql.conf`
-* `sudo -u postgres psql` and then
+* `sudo -u postgres psql` and then:
 ```
-createuser --username=postgres --no-superuser --pwprompt dspace
-createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
+CREATE USER dspace WITH PASSWORD 'secret';
 ```
+password is writen in `dspace.cfn`.
 
