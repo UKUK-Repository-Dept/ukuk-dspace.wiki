@@ -44,3 +44,7 @@ password is writen in `dspace.cfn`.
 sudo su postgres
 createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
 ```
+
+TODO copy data from gull
+
+### tomcat
