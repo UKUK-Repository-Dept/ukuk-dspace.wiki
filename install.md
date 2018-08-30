@@ -10,7 +10,7 @@ mkdir /opt/dspace/
 mkdir /opt/dspace.build/
 chown dspace:tomcat /opt/dspace
 chown dspace:tomcat /opt/dspace.build/
-usermod -a -G g tomcat dspace
+usermod -G g tomcat dspace
 ```
 ### Sources
 Copy git data to `dspace.build` and config file:
