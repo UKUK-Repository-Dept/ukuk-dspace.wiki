@@ -12,6 +12,13 @@ chown dspace:tomcat /opt/dspace
 chown dspace:tomcat /opt/dspace.build/
 usermod -G g tomcat dspace
 ```
+
+## Allow dspace restart tomcat
+Add row to end of `visudo`.
+```
+dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
+```
+
 ### Sources
 Copy git data to `dspace.build` and config file:
 ```
