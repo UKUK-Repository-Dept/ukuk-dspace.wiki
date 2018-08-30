@@ -1,6 +1,6 @@
 # Detailed istallation guide on Fedora
 
-basesed on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+DSpace#InstallingDSpace-InstallationInstructions)
+based on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+DSpace#InstallingDSpace-InstallationInstructions)
 ### Prepare folders
 TODO dočistit: 
 ```
