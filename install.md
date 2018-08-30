@@ -2,7 +2,7 @@
 
 basesed on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+DSpace#InstallingDSpace-InstallationInstructions)
 ### Prepare folders
-As root: 
+TODO dočistit: 
 ```
 sudo useradd -r -s /bin/false USERNAME
 usermod -d /opt/dspace -m dspace
@@ -13,8 +13,12 @@ chown dspace:tomcat /opt/dspace.build/
 usermod -G g tomcat dspace
 ```
 
-## Allow dspace restart tomcat
-Add row to end of `visudo`.
+### DSpace user
+Create dspace user
+```
+sudo useradd -m -d /opt/dspace dscace -K UMASK=0022 -G tomcat
+```
+To allow dspace restart tomcat add row to end of `visudo`.
 ```
 dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
 ```
