@@ -31,8 +31,13 @@ dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
 ### Sources
 Clone git to `/opt/dspace.build`:
 ```
-git clone git@github.com:jitka/ukuk-dspace.git
+sudo mkdir /opt/dspace.build
+cd /opt/dspace.build
+git init .
+git remote add origin git@github.com:jitka/ukuk-dspace.git
+git pull origin master
 ```
+
 Copy **private** config file from server.
 ```
 scp [user]@[server]:[dspace_source]/dspace.cfg [dspace]/dspace.build
