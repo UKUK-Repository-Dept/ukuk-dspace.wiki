@@ -21,6 +21,7 @@ chown dspace:tomcat /opt/dspace.build/
 Create dspace user
 ```
 sudo useradd -m -d /opt/dspace dscace -K UMASK=0022 -G tomcat
+sudo chown dspace:tomcat /opt/dspace
 ```
 To allow dspace restart tomcat add row to end of `visudo`.
 ```
@@ -29,13 +30,14 @@ dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
 
 
 ### Sources
-Clone git to `/opt/dspace.build`:
+As root:
 ```
-sudo mkdir /opt/dspace.build
+mkdir /opt/dspace.build
 cd /opt/dspace.build
 git init .
 git remote add origin git@github.com:jitka/ukuk-dspace.git
 git pull origin master
+chown dspace:tomcat /opt/dspace.build/
 ```
 
 Copy **private** config file from server.
