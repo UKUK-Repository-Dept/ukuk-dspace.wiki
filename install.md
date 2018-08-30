@@ -1,4 +1,4 @@
-# Detailed installation guide on Fedora
+# Install DSpace on Fedora
 
 based on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+DSpace#InstallingDSpace-InstallationInstructions)
 
