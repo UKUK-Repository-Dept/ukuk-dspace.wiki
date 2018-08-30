@@ -36,7 +36,7 @@ mkdir /opt/dspace.build
 cd /opt/dspace.build
 git init .
 git remote add origin git@github.com:jitka/ukuk-dspace.git
-git pull origin master
+git pull origin develop
 chown dspace:tomcat -R /opt/dspace.build/
 ```
 
