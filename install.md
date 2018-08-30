@@ -37,7 +37,7 @@ cd /opt/dspace.build
 git init .
 git remote add origin git@github.com:jitka/ukuk-dspace.git
 git pull origin master
-chown dspace:tomcat /opt/dspace.build/
+chown dspace:tomcat -R /opt/dspace.build/
 ```
 
 Copy **private** config file from server.
