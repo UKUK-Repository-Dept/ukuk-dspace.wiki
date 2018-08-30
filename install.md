@@ -4,20 +4,17 @@ based on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+D
 
 ### Install dependences 
 ```
-sudo dnf udate
+sudo dnf update
 sudo dnf in maven ant postgresql-server tomcat
 ```
 
 ### Prepare folders
 TODO dočistit: 
 ```
-sudo useradd -r -s /bin/false USERNAME
-usermod -d /opt/dspace -m dspace
 mkdir /opt/dspace/
 mkdir /opt/dspace.build/
 chown dspace:tomcat /opt/dspace
 chown dspace:tomcat /opt/dspace.build/
-usermod -G g tomcat dspace
 ```
 
 ### DSpace user
