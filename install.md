@@ -1,6 +1,13 @@
-# Detailed istallation guide on Fedora
+# Detailed installation guide on Fedora
 
 based on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+DSpace#InstallingDSpace-InstallationInstructions)
+
+### Install dependences 
+```
+sudo dnf udate
+sudo dnf in maven ant postresql-server tomcat
+```
+
 ### Prepare folders
 TODO dočistit: 
 ```
@@ -29,10 +36,7 @@ Copy git data to `dspace.build` and config file:
 scp [user]@[server]:[dspace_source]/dspace.cfg [dspace]/dspace.build
 ```
 
-### Install dependences 
-```
-sudo dnf in maven ant postresql-server tomcat
-```
+
 
 ## Database
 
