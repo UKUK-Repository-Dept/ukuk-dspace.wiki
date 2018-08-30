@@ -20,7 +20,7 @@ chown dspace:tomcat /opt/dspace.build/
 ### DSpace user
 Create dspace user
 ```
-sudo useradd -m -d /opt/dspace dscace -K UMASK=0022 -G tomcat
+sudo useradd -m -d /opt/dspace dspace -K UMASK=0022 -G tomcat
 sudo chown dspace:tomcat /opt/dspace
 ```
 To allow dspace restart tomcat add row to end of `visudo`.
