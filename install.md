@@ -30,6 +30,8 @@ dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
 
 
 ### Sources
+As dspace create new key `ssh-keygen` and add it to your github account.
+
 As root:
 ```
 mkdir /opt/dspace.build
