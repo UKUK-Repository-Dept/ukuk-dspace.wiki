@@ -5,7 +5,7 @@ based on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+D
 ### Install dependences 
 ```
 sudo dnf udate
-sudo dnf in maven ant postresql-server tomcat
+sudo dnf in maven ant postgresql-server tomcat
 ```
 
 ### Prepare folders
@@ -30,8 +30,13 @@ To allow dspace restart tomcat add row to end of `visudo`.
 dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
 ```
 
+
 ### Sources
-Copy git data to `dspace.build` and config file:
+Clone git to `/opt/dspace.build`:
+```
+git clone git@github.com:jitka/ukuk-dspace.git
+```
+Copy **private** config file from server.
 ```
 scp [user]@[server]:[dspace_source]/dspace.cfg [dspace]/dspace.build
 ```
