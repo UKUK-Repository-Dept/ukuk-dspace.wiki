@@ -93,7 +93,11 @@ psql --set ON_ERROR_STOP=on dspace < /tmp/dump
 
 ## Deploy
 
-`export TOMCAT_USER=dspace`
+Set tomcat user:
+```
+export TOMCAT_USER=dspace
+echo TOMCAT_USER=dspace | sudo tee -a /etc/environment
+```
 
 To `/etc/tomcat/tomcat.conf` add row `JAVA_OPTS="-Xmx512M -Xms64M -Dfile.encoding=UTF-8`
 
