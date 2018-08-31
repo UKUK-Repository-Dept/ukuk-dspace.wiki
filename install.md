@@ -24,9 +24,8 @@ dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
 ### Sources
 As dspace create new key `ssh-keygen` and add it to your github account.
 
-chci aby user mohl editovat ty soubory
-```
-sudo
+TODO chci aby user mohl editovat ty soubory
+
 As root:
 ```
 mkdir /opt/dspace.build
