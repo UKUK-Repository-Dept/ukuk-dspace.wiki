@@ -8,14 +8,6 @@ sudo dnf update
 sudo dnf in maven ant postgresql-server tomcat
 ```
 
-### Prepare folders
-TODO dočistit: 
-```
-mkdir /opt/dspace/
-mkdir /opt/dspace.build/
-chown dspace:tomcat /opt/dspace
-chown dspace:tomcat /opt/dspace.build/
-```
 
 ### DSpace user
 Create dspace user
@@ -32,6 +24,9 @@ dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
 ### Sources
 As dspace create new key `ssh-keygen` and add it to your github account.
 
+chci aby user mohl editovat ty soubory
+```
+sudo
 As root:
 ```
 mkdir /opt/dspace.build
@@ -47,6 +42,12 @@ Copy **private** config file from server.
 scp [user]@[server]:[dspace_source]/dspace.cfg [dspace]/dspace.build
 ```
 
+TODO dočistit: 
+```
+mkdir /opt/dspace.build/
+chown dspace:tomcat /opt/dspace
+chown dspace:tomcat /opt/dspace.build/
+```
 
 
 ## Database
@@ -61,27 +62,31 @@ sudo systemctl start postgresql
 sudo systemctl enable postgresql
 ```
 
-## Create user:
+#### Create user:
 ```
 sudo -u postgres psql
 CREATE USER dspace WITH PASSWORD 'secret';
 ```
 password is writen in `dspace.cfg`.
 
-## Create database:
+#### Create database:
 ```
 sudo su postgres
 createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
 ```
 
-## Copy database
-User dspage on gull.is.cuni.cz:
+#### Copy database:
+User dspase on gull.is.cuni.cz:
 ```
 pg_dump dspace > /tmp/dump
 ```
 As user on localhost:
 ````
 scp novotj@gull.is.cuni.cz:/tmp/dump /tmp/dump
+```
+As user dspace on localhost:
+```
+psql --set ON_ERROR_STOP=on dspace < /tmp/dump
 ```
 
 ### tomcat
