@@ -74,6 +74,11 @@ sudo su postgres
 createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
 ```
 
+## Copy database
+User dspage on gull.is.cuni.cz:
+```
+pg_dump dspace > /tmp/dump
+```
 TODO copy data from test server
 
 ### tomcat
