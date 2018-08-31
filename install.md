@@ -80,16 +80,18 @@ User dspase on gull.is.cuni.cz:
 ```
 pg_dump dspace > /tmp/dump
 ```
+
 As user on localhost:
 ````
 scp novotj@gull.is.cuni.cz:/tmp/dump /tmp/dump
 ```
+
 As user dspace on localhost:
 ```
 psql --set ON_ERROR_STOP=on dspace < /tmp/dump
 ```
 
-### tomcat
+## Deploy
 
 `export TOMCAT_USER=dspace`
 
