@@ -79,7 +79,10 @@ User dspage on gull.is.cuni.cz:
 ```
 pg_dump dspace > /tmp/dump
 ```
-TODO copy data from test server
+As user on localhost:
+````
+scp novotj@gull.is.cuni.cz:/tmp/dump /tmp/dump
+```
 
 ### tomcat
 
