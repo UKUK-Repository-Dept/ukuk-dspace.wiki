@@ -66,6 +66,7 @@ sudo systemctl enable postgresql
 ```
 sudo -u postgres psql
 CREATE USER dspace WITH PASSWORD 'secret';
+ALTER ROLE dspace superuser; # to be able read dump
 ```
 password is writen in `dspace.cfg`.
 
