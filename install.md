@@ -92,6 +92,13 @@ echo TOMCAT_USER=dspace | sudo tee -a /etc/environment
 sudo systemctl start tomcat
 sudo systemctl enable tomcat
 ```
+```$ cat /etc/tomcat/Catalina/localhost/ROOT.xml 
+<?xml version='1.0'?>
+<Context
+    docBase="/opt/dspace/webapps/xmlui"
+    reloadable="true"
+    cachingAllowed="false" useRelativeRedirects="false"/>
+```
 
 ## Build
 
