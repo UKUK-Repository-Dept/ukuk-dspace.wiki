@@ -14,6 +14,7 @@ Create dspace user
 ```
 sudo useradd -m -d /opt/dspace dspace -K UMASK=0022 -G tomcat
 sudo chown dspace:tomcat /opt/dspace
+sudo mkdir /var/lib/dspace # for lock
 ```
 To allow dspace restart tomcat add row to end of `visudo`.
 ```
@@ -99,3 +100,6 @@ as dspace user:
 cd /opt/dspace.build/
 ./build.sh
 ```
+
+In your browser check [http://localhost:8080/xmlui/](http://localhost:8080/xmlui/).
+
