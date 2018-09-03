@@ -36,7 +36,7 @@ sudo chown dspace:tomcat -R /opt/dspace.build/
 
 Copy **private** config file from server.
 ```
-scp [user]@[server]:[dspace_source]/dspace.cfg [dspace]/dspace.build
+scp novotj@gull.is.cuni.cz:/opt/dspace.build/dspace.cfg /opt/dspace.build
 ```
 
 
