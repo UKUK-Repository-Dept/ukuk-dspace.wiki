@@ -24,28 +24,19 @@ dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
 ### Sources
 As dspace create new key `ssh-keygen` and add it to your github account.
 
-TODO chci aby user mohl editovat ty soubory
-
-As root:
+as user:
 ```
-mkdir /opt/dspace.build
-cd /opt/dspace.build
-git init .
-git remote add origin git@github.com:jitka/ukuk-dspace.git
-git pull origin develop
-chown dspace:tomcat -R /opt/dspace.build/
+cd git
+git clone git@github.com:jitka/ukuk-dspace.git
+sudo mkdir /opt/dspace.build
+sudo cp -a ukuk-dspace/* /opt/dspace.build/
+sudo cp -a ukuk-dspace/.* /opt/dspace.build/
+sudo chown dspace:tomcat -R /opt/dspace.build/
 ```
 
 Copy **private** config file from server.
 ```
 scp [user]@[server]:[dspace_source]/dspace.cfg [dspace]/dspace.build
-```
-
-TODO dočistit: 
-```
-mkdir /opt/dspace.build/
-chown dspace:tomcat /opt/dspace
-chown dspace:tomcat /opt/dspace.build/
 ```
 
 
