@@ -91,3 +91,5 @@ sudo scp novotj@gull.is.cuni.cz:/etc/tomcat/Catalina/localhost/* /etc/tomcat/Cat
 sudo systemctl start tomcat
 sudo systemctl enable tomcat
 ```
+
+In your browser check `http://localhost:8080/xmlui/`.
