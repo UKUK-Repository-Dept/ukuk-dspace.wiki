@@ -91,21 +91,14 @@ psql --set ON_ERROR_STOP=on dspace < /tmp/dump
 export TOMCAT_USER=dspace
 echo TOMCAT_USER=dspace | sudo tee -a /etc/environment
 sudo scp novotj@gull.is.cuni.cz:/etc/tomcat/Catalina/localhost/* /etc/tomcat/Catalina/localhost
-sudo chown 
+/etc/tomcat/Catalina/localhost
 sudo systemctl start tomcat
 sudo systemctl enable tomcat
 ```
 
+## Build
 Folowing file has to by own by tomcat:
 ```$ cat /etc/tomcat/Catalina/localhost/ROOT.xml 
-<?xml version='1.0'?>
-<Context
-    docBase="/opt/dspace/webapps/xmlui"
-    reloadable="true"
-    cachingAllowed="false" useRelativeRedirects="false"/>
-```
-
-## Build
 
 as dspace user:
 ```
