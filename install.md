@@ -14,7 +14,7 @@ Create dspace user
 ```
 sudo useradd -m -d /opt/dspace dspace -K UMASK=0022 -G tomcat
 sudo chown dspace:tomcat /opt/dspace
-sudo mkdir /var/lib/dspace # for lock
+sudo mkdir -m 777 /var/lib/dspace # for lock
 ```
 To allow dspace restart tomcat add row to end of `visudo`.
 ```
