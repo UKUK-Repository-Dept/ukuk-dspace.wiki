@@ -93,6 +93,8 @@ echo TOMCAT_USER=dspace | sudo tee -a /etc/environment
 sudo systemctl start tomcat
 sudo systemctl enable tomcat
 ```
+
+Folowing file has to by own by tomcat:
 ```$ cat /etc/tomcat/Catalina/localhost/ROOT.xml 
 <?xml version='1.0'?>
 <Context
