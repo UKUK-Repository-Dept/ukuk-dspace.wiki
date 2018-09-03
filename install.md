@@ -17,7 +17,7 @@ sudo chown dspace:tomcat /opt/dspace
 ```
 To allow dspace restart tomcat add row to end of `visudo`.
 ```
-dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
+sudo dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
 ```
 
 
