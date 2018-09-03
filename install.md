@@ -82,7 +82,7 @@ As user dspace on localhost:
 psql --set ON_ERROR_STOP=on dspace < /tmp/dump
 ```
 
-## Deploy
+## Tomcat
 
 ```
 export TOMCAT_USER=dspace
@@ -92,4 +92,10 @@ sudo systemctl start tomcat
 sudo systemctl enable tomcat
 ```
 
-In your browser check [http://localhost:8080/xmlui/](http://localhost:8080/xmlui/).
+## Build
+
+as dspace user:
+```
+cd /opt/dspace.build/
+./build.sh
+```
