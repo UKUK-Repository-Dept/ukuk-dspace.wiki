@@ -92,4 +92,4 @@ sudo systemctl start tomcat
 sudo systemctl enable tomcat
 ```
 
-In your browser check `http://localhost:8080/xmlui/`.
+In your browser check [http://localhost:8080/xmlui/](http://localhost:8080/xmlui/).
