@@ -24,8 +24,8 @@ dspace ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart tomcat
 ### Sources
 As dspace create new key `ssh-keygen` and add it to your github account.
 
-as user:
 ```
+sudo mkdir /opt/dspace.build/
 cd git
 git clone git@github.com:jitka/ukuk-dspace.git
 sudo mkdir /opt/dspace.build
