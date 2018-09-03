@@ -88,10 +88,5 @@ Set tomcat user:
 ```
 export TOMCAT_USER=dspace
 echo TOMCAT_USER=dspace | sudo tee -a /etc/environment
-```
-
-To `/etc/tomcat/tomcat.conf` add row `JAVA_OPTS="-Xmx512M -Xms64M -Dfile.encoding=UTF-8`
-
-```
 sudo scp novotj@gull.is.cuni.cz:/etc/tomcat/Catalina/localhost/* /etc/tomcat/Catalina/localhost
 ```
