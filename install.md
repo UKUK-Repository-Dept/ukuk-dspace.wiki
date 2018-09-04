@@ -91,9 +91,10 @@ psql --set ON_ERROR_STOP=on dspace < /tmp/dump
 export TOMCAT_USER=dspace
 echo TOMCAT_USER=dspace | sudo tee -a /etc/environment
 sudo scp novotj@gull.is.cuni.cz:/etc/tomcat/Catalina/localhost/* /etc/tomcat/Catalina/localhost
+sudo cp /etc/tomcat/Catalina/localhost/ROOT.xml /etc/tomcat/Catalina/localhost/xmlui.xml
+sudo chown dspace:dspace  /etc/tomcat/Catalina/localhost/*
 ```
-`ROOT.xml` copy to `xmlui`
-put `/xmlui` to dspace.cfg 
+
 ```
 /etc/tomcat/Catalina/localhost
 sudo systemctl start tomcat
