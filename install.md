@@ -101,8 +101,6 @@ sudo systemctl enable tomcat
 ```
 
 ## Build
-Folowing file has to by own by tomcat:
-```$ cat /etc/tomcat/Catalina/localhost/ROOT.xml 
 
 as dspace user:
 ```
