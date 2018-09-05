@@ -2,6 +2,9 @@
 
 based on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+DSpace#InstallingDSpace-InstallationInstructions)
 [tomcat tutorial](https://ask.fedoraproject.org/en/question/72710/how-to-install-start-apache-tomcat-on-fedora-22and-also-how-to-run-jsp-program/)
+```
+sudo journalctl -r -u tomcat
+```
 
 ### Install dependences 
 ```
