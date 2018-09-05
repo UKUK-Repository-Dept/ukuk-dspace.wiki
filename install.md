@@ -45,7 +45,7 @@ Copy **private** config file from server.
 ```
 scp novotj@gull.is.cuni.cz:/opt/dspace.build/dspace.cfg /opt/dspace.build
 ```
-
+set `dspace.url = localhost:8080/xmlui`
 
 ## Database
 
