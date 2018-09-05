@@ -18,7 +18,7 @@ put `/xmlui` to dspace.cfg
 Create dspace user
 ```
 sudo useradd -m -d /opt/dspace dspace -K UMASK=0022 -G tomcat
-chmod -R g=u /opt/dspace/
+sudo chmod -R g=u /opt/dspace/
 sudo chown dspace:tomcat /opt/dspace
 sudo mkdir -m 777 /var/lib/dspace # for lock
 sudo chown dspace /var/lib/dspace
