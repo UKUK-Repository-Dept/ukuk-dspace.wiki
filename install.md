@@ -36,7 +36,6 @@ As dspace create new key `ssh-keygen` and add it to your github account.
 sudo mkdir /opt/dspace.build/
 cd git
 git clone git@github.com:jitka/ukuk-dspace.git
-sudo mkdir /opt/dspace.build
 sudo cp -a ukuk-dspace/* /opt/dspace.build/
 sudo cp -a ukuk-dspace/.* /opt/dspace.build/
 sudo chown dspace:tomcat -R /opt/dspace.build/
