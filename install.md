@@ -49,15 +49,14 @@ set `dspace.url = localhost:8080/xmlui`
 
 ## Database
 
-Add `host dspace dspace 127.0.0.1 255.255.255.255 md5` to `/var/lib/pgsql/data/pg_hba.conf` before `all`
-
-Uncomment `listen_addresses = 'localhost'` in `/var/lib/pgsql/data/postgresql.conf`.
-
 ```
 sudo postgresql-setup initdb
 sudo systemctl start postgresql
 sudo systemctl enable postgresql
 ```
+Add `host dspace dspace 127.0.0.1 255.255.255.255 md5` to `/var/lib/pgsql/data/pg_hba.conf` before `all`
+
+Uncomment `listen_addresses = 'localhost'` in `/var/lib/pgsql/data/postgresql.conf`.
 
 #### Create user:
 ```
