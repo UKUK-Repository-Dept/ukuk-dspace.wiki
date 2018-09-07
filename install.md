@@ -99,7 +99,6 @@ sudo chown dspace:dspace  /etc/tomcat/Catalina/localhost/*
 ```
 
 ```
-/etc/tomcat/Catalina/localhost
 sudo systemctl start tomcat
 sudo systemctl enable tomcat
 ```
