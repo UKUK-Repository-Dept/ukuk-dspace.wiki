@@ -13,7 +13,7 @@ in `/opt/dspace/log`
 on gull
 `/var/log/tomcat-dspace`
 
-### Maniging users
+### Managing users
 ```
 /opt/dspace/bin/dspace user --list
 ```
