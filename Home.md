@@ -22,4 +22,4 @@ vi -p /opt/dspace/log/*$(date +%F)*
 /opt/dspace/bin/dspace user --list
 ```
 * [dspace manual](https://wiki.duraspace.org/display/DSDOC5x/Managing+User+Accounts)
-* [shibbonet attributes](https://attributes.eduid.cz/)
+* [shibboleth attributes](https://attributes.eduid.cz/)
