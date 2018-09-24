@@ -4,14 +4,17 @@
 
 ### Logging
 
-on localhost
+#### localhost
 ```
 sudo journalctl -r -u tomcat
+vim /opt/dspace/log
 ```
-in `/opt/dspace/log`
 
-on gull
-`/var/log/tomcat-dspace`
+
+#### gull
+```
+vi /var/log/tomcat-dspace
+```
 
 ### Managing users
 ```
