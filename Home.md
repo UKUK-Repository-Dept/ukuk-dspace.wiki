@@ -13,7 +13,7 @@ vim /opt/dspace/log
 
 #### gull
 ```
-ls /var/log/tomcat-dspace
+vi -p /var/log/tomcat-dspace/*$(date +%F)*
 ```
 
 ### Managing users
