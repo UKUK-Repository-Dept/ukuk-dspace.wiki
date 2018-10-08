@@ -4,7 +4,7 @@
 
 ### Logging
 
-### Shibboleth DEBUG logging
+#### Shibboleth DEBUG logging
 `log4j.properties` - add line `log4j.logger.org.dspace.authenticate.ShibAuthentication=DEBUG`
 
 #### localhost
