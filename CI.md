@@ -19,6 +19,7 @@ git log --abbrev-commit --pretty=oneline
 2) Your develop branch should be up to date.
 ```
 git checkout develop
+git fetch UKUK-Repository-Dept
 git rebase UKUK-Repository-Dept/develop
 git push
 ```
