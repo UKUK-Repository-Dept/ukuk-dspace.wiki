@@ -80,10 +80,11 @@ As user on localhost:
 scp novotj@gull.is.cuni.cz:/tmp/dump /tmp/dump
 ```
 
-#### Delete databes:
+#### Delete database:
 ```
-sudo su postgres
-createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
+sudo systemctl stop tomcat
+sudo -u postgres psql
+DROP DATABASE dspace;
 ```
 
 #### Import database:
