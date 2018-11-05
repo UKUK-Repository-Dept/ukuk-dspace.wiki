@@ -80,6 +80,13 @@ As user on localhost:
 scp novotj@gull.is.cuni.cz:/tmp/dump /tmp/dump
 ```
 
+#### Delete databes:
+```
+sudo su postgres
+createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
+```
+
+#### Import database:
 As user dspace on localhost:
 ```
 psql --set ON_ERROR_STOP=on dspace < /tmp/dump
