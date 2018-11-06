@@ -13,7 +13,7 @@ log4j.logger.org.dspace.authenticate.ShibAuthentication=DEBUG
 #### localhost
 ```
 sudo journalctl -r -u tomcat
-vim /opt/dspace/log
+vim -p /opt/dspace/log/*$(date +%F)*
 ```
 
 
