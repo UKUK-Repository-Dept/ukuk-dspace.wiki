@@ -43,4 +43,5 @@ TODO this run curration task only in first organisation.
 Jitka's hint:
 ```
 sudo cp ~/git/ukuk-dspace/dspace-api/src/main/java/org/dspace/ctask/general/ExtendMetadata.java /opt/dspace.build/dspace-api/src/main/java/org/dspace/ctask/general/
+sudo -u dspace /opt/dspace.build/build.sh
 ```
