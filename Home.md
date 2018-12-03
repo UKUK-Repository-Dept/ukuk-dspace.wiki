@@ -29,3 +29,18 @@ vi -p /opt/dspace/log/*$(date +%F)*
 ```
 * [dspace manual](https://wiki.duraspace.org/display/DSDOC5x/Managing+User+Accounts)
 * [shibboleth attributes](https://attributes.eduid.cz/)
+
+### Couration task
+
+To create new curation task create file in `[dspace-source]/dspace-api/src/main/java/org/dspace/ctask/general/` and mention it in `dspace/config/modules/curate.cfg`. 
+
+Run curration task:
+```
+sudo -u dspace /opt/dspace/bin/dspace curate -t extendmetadata -i all
+```
+TODO this run curration task only in first organisation.
+
+Jitka's hint:
+```
+sudo cp ~/git/ukuk-dspace/dspace-api/src/main/java/org/dspace/ctask/general/ExtendMetadata.java /opt/dspace.build/dspace-api/src/main/java/org/dspace/ctask/general/
+```
