@@ -33,6 +33,7 @@ vi -p /opt/dspace/log/*$(date +%F)*
 ### Couration task
 
 [doc](https://wiki.duraspace.org/display/DSDOC5x/Curation+System#CurationSystem-Onthecommandline)
+[workfrow](https://wiki.duraspace.org/display/DSDOC5x/Configurable+Workflow)
 
 To create new curation task create file in `[dspace-source]/dspace-api/src/main/java/org/dspace/ctask/general/` and mention it in `dspace/config/modules/curate.cfg`. 
 
