@@ -6,11 +6,18 @@
 
 Rebuild is necessary after logging preference save.
 
-#### Shibboleth DEBUG logging
+#### DEBUG logging
 In file `/opt/dspace.build/dspace/config/log4j.properties` add line: 
+
+*Shibboleth*
 ```
 log4j.logger.org.dspace.authenticate.ShibAuthentication=DEBUG
 ```
+*Curation task*
+```
+log4j.logger.org.dspace.curate=DEBUG
+log4j.logger.org.dspace.ctask=DEBUG
+```                           
 
 #### localhost
 ```
