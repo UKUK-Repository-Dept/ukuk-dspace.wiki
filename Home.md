@@ -4,6 +4,8 @@
 
 ### Logging
 
+Rebuild is necessary after logging preference save.
+
 #### Shibboleth DEBUG logging
 In file `/opt/dspace.build/dspace/config/log4j.properties` add line: 
 ```
