@@ -50,7 +50,6 @@ Run curration task:
 ```
 sudo -u dspace /opt/dspace/bin/dspace curate -t extendmetadata -i all
 ```
-TODO this run curration task only in first organisation.
 
 Jitka's hint:
 ```
