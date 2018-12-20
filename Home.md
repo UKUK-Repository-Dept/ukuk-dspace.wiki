@@ -1,6 +1,8 @@
 * [continous integration](CI)
 * [localhost install](install)
 
+### hotfix
+comment second plugin in `dspace/modules/xmlui-mirage2/pom.xml`
 
 ### Logging
 
