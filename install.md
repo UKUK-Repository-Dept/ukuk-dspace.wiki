@@ -38,10 +38,18 @@ sudo chown dspace:tomcat -R /opt/dspace.build/
 ```
 
 Copy **private** config file from server.
+
+OLD
 ```
 scp novotj@gull.is.cuni.cz:/opt/dspace.build/dspace.cfg /opt/dspace.build
 ```
 set `dspace.url = localhost:8080/xmlui`
+
+NEW
+```
+scp novotj@gull.is.cuni.cz:/opt/dspace.build/build-localhost.properties /opt/dspace.build/build-`uname -n`.properties
+```
+
 
 ## Database
 
