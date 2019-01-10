@@ -50,6 +50,8 @@ NEW
 scp novotj@gull.is.cuni.cz:/opt/dspace.build/build-localhost.properties /opt/dspace.build/build-`uname -n`.properties
 ```
 
+## XMLUI
+[TODO](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
 
 ## Database
 
