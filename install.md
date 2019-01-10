@@ -2,6 +2,7 @@
 
 based on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+DSpace#InstallingDSpace-InstallationInstructions)
 [tomcat tutorial](https://ask.fedoraproject.org/en/question/72710/how-to-install-start-apache-tomcat-on-fedora-22and-also-how-to-run-jsp-program/)
+[xmlui-mirage2](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
 
 ### Install dependences 
 ```
@@ -51,7 +52,7 @@ scp novotj@gull.is.cuni.cz:/opt/dspace.build/build-localhost.properties /opt/dsp
 ```
 
 ## XMLUI
-[TODO](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
+
 
 ## Database
 
