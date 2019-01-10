@@ -1,5 +1,6 @@
 * [continous integration](CI)
 * [localhost install](install)
+* [docker](docker)
 
 ### hotfix
 comment second saumya plugin in `dspace/modules/xmlui-mirage2/pom.xml`
