@@ -9,7 +9,6 @@ based on [install guide](https://wiki.duraspace.org/display/DSDOC5x/Installing+D
 sudo dnf update
 sudo dnf in maven ant postgresql-server tomcat
 ```
-put `/xmlui` to dspace.cfg 
 
 
 ### DSpace user
