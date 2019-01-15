@@ -7,9 +7,10 @@ sudo groupadd docker
 sudo usermod -aG docker $USER
 ```
 
-# Tutorials 
+# Tutorials & TODO
 * [dspace 6 -dev](https://github.com/DSpace-Labs/dspace-dev-docker)
 * [fix building](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
+* [Search engine - solr](https://wiki.duraspace.org/display/DSPACE/Solr)
 
 # Problem
 ```
