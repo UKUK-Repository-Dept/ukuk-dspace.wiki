@@ -13,7 +13,7 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 * [fix building](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
 * [Search engine - solr](https://wiki.duraspace.org/display/DSPACE/Solr)
 
-# Start deamon
+# Start 
 ```
 $ docker-compose up -d
 ```
