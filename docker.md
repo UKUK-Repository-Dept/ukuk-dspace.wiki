@@ -9,6 +9,7 @@ sudo usermod -aG docker $USER
 
 # Tutorials 
 * [dspace 6 -dev](https://github.com/DSpace-Labs/dspace-dev-docker)
+* [fix building](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
 
 # Problem
 ```
