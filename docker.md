@@ -6,6 +6,7 @@ sudo dnf install docker docker-compose
 sudo groupadd docker
 sudo usermod -aG docker $USER
 ```
+When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com/how-to-clear-the-sssd-cache-in-linux/) helps.
 
 # Tutorials & TODO
 * [dspace 6 -dev](https://github.com/DSpace-Labs/dspace-dev-docker)
