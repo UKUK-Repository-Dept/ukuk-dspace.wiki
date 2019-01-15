@@ -5,6 +5,11 @@
 ### hotfix
 comment second saumya plugin in `dspace/modules/xmlui-mirage2/pom.xml`
 
+### Engines
+* [localhost](http://localhost:8080/xmlui/)
+* [gull](https://gull.is.cuni.cz/)
+* [dodo](https://dspace.cuni.cz/)
+
 ### Logging
 
 Rebuild is necessary after logging preference save.
