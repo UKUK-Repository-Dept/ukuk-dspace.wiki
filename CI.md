@@ -34,7 +34,7 @@ git checkout -b feature/[name]
 8) Gull server automaticaly run `build.sh`. Test that everything works.
 9) Post your changes to `master`. [Detailed instruction](https://github.com/geodynamics/specfem3d/wiki/Merging-Development-Branches-into-Master)
 ```
-git checkout --track UKUK-Repository-Dept/master
+git checkout UKUK-Repository-Dept/master
 git merge UKUK-Repository-Dept/develop
 git push UKUK-Repository-Dept master
 ```
