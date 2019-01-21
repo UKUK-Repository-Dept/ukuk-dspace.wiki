@@ -13,6 +13,7 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 * [fix building](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
 * [Search engine - solr](https://wiki.duraspace.org/display/DSPACE/Solr)
 * [copy vs mount](https://forums.docker.com/t/best-practices-for-getting-code-into-a-container-git-clone-vs-copy-vs-data-container/4077/2)
+* [docker tutorial](https://docs.docker.com/get-started/)
 
 # Start 
 ```
