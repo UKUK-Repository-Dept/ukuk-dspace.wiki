@@ -18,4 +18,5 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 # Start 
 ```
 docker-compose up -d
+docker run ukuk-dspace_dspace-dev
 ```
