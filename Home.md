@@ -7,6 +7,7 @@ comment second saumya plugin in `dspace/modules/xmlui-mirage2/pom.xml`
 
 ### Engines
 * [localhost](http://localhost:8080/xmlui/)
+`sudo -u dspace -s <<< "cd /opt/dspace.build && ./build.sh"`
 * [gull](https://gull.is.cuni.cz/)
 * [dodo](https://dspace.cuni.cz/)
 
@@ -62,5 +63,4 @@ sudo -u dspace /opt/dspace/bin/dspace curate -t extendmetadata -i all
 Jitka's hint:
 ```
 sudo cp ~/git/ukuk-dspace/dspace-api/src/main/java/org/dspace/ctask/general/ExtendMetadata.java /opt/dspace.build/dspace-api/src/main/java/org/dspace/ctask/general/
-sudo -u dspace -s <<< "cd /opt/dspace.build && ./build.sh"
 ```
