@@ -14,6 +14,7 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 * [Search engine - solr](https://wiki.duraspace.org/display/DSPACE/Solr)
 * [copy vs mount](https://forums.docker.com/t/best-practices-for-getting-code-into-a-container-git-clone-vs-copy-vs-data-container/4077/2)
 * [docker tutorial](https://docs.docker.com/get-started/)
+* [add user alpine](https://github.com/figaw/alpine-git-clone/blob/master/Dockerfile)
 
 # Start 
 ```
