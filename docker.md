@@ -12,7 +12,7 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 * [dspace 6 -dev](https://github.com/DSpace-Labs/dspace-dev-docker)
 * [fix building](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
 * [Search engine - solr](https://wiki.duraspace.org/display/DSPACE/Solr)
-* [copy vs mount](https://forums.docker.com/t/best-practices-for-getting-code-into-a-container-git-clone-vs-copy-vs-data-container/4077/2)
+* [copy vs mount](https://forums.docker.com/t/best-practices-for-getting-code-into-a-container-git-clone-vs-copy-vs-data-container/4077/2) ADD vs VOLUME
 * [docker tutorial](https://docs.docker.com/get-started/)
 * [add user alpine](https://github.com/figaw/alpine-git-clone/blob/master/Dockerfile)
 * [general Dockerfile doc](https://docs.docker.com/engine/reference/builder/)
