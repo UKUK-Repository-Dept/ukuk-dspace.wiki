@@ -22,5 +22,7 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 ```
 docker-compose up -d
 docker run ukuk-dspace_dspace-dev
-docker build --tag=dspace .
+docker build . --tag=dspace -f Dockerfile && docker run -p 4000:80 dspace
+docker exec -i -t ukuk-dspace_dspace_1 /bin/bash
+
 ```
