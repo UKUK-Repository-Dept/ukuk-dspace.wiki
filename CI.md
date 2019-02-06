@@ -40,4 +40,4 @@ git checkout UKUK-Repository-Dept/master
 git merge UKUK-Repository-Dept/develop
 git push UKUK-Repository-Dept master
 ```
-10) DSpace is automaticly build on dodo. Changes are at production.
+10) Run `./build.sh` on dodo.
