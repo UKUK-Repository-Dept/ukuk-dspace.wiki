@@ -7,7 +7,7 @@ git remote add UKUK-Repository-Dept git@github.com:UKUK-Repository-Dept/ukuk-dsp
 ```
 
 
-## Workflow
+## Develop workflow
 
 Check your git graph at [github](https://github.com/UKUK-Repository-Dept/ukuk-dspace/network) or localy:
 ```
@@ -28,12 +28,13 @@ git push
 git checkout -b feature/[name]
 ```
 4) Create branch in your own fork an prepare commits. 
+5) Push `git push` commit. 
 5) Select "compare & pull request" in your github repo page.
 6) [Optional] Ask for review.
 7) In `UKUK-Repository-Dept/ukuk-dspace` repo accept pull request. This is possible only if all travis tests pass.
 8) Gull server automaticaly run `build.sh`. Test that everything works.
 
-## Merge to master.
+## Production workflow
 
 [Detailed instruction](https://github.com/geodynamics/specfem3d/wiki/Merging-Development-Branches-into-Master)
 
