@@ -43,7 +43,7 @@ git clone git@github.com:UKUK-Repository-Dept/ukuk-dspace.git
 cd ukuk-dspace/
 ``` 
 
-## Maintainer workflow
+## Maintainer setup
 
 [Detailed instruction](https://github.com/geodynamics/specfem3d/wiki/Merging-Development-Branches-into-Master)
 
