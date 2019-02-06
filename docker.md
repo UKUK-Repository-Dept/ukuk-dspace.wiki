@@ -17,6 +17,7 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 * [add user alpine](https://github.com/figaw/alpine-git-clone/blob/master/Dockerfile)
 * [general Dockerfile doc](https://docs.docker.com/engine/reference/builder/)
 * [maven oficial Dockerfile](https://github.com/carlossg/docker-maven/blob/05f4802aa5c253dcf75fe967c6f45b3fb1e2f26e/jdk-7-alpine/Dockerfile)
+* TODO zdrojaky strčit do source složky a věci pro docker mít bokem
 
 # Start 
 ```
