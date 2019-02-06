@@ -34,7 +34,7 @@ git checkout -b feature/[name]
 7) In `UKUK-Repository-Dept/ukuk-dspace` repo accept pull request. This is possible only if all travis tests pass.
 8) Gull server automaticaly run `build.sh`. Test that everything works.
 
-## Maintainer workflow
+## Maintainer setup
 
 1) Create separate dir for main repo. eg. `mkdir maintainer && cd maintainer`
 2) Clone this repo
@@ -43,7 +43,7 @@ git clone git@github.com:UKUK-Repository-Dept/ukuk-dspace.git
 cd ukuk-dspace/
 ``` 
 
-## Maintainer setup
+## Maintainer workflow
 
 [Detailed instruction](https://github.com/geodynamics/specfem3d/wiki/Merging-Development-Branches-into-Master)
 
