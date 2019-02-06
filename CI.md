@@ -32,12 +32,20 @@ git checkout -b feature/[name]
 6) [Optional] Ask for review.
 7) In `UKUK-Repository-Dept/ukuk-dspace` repo accept pull request. This is possible only if all travis tests pass.
 8) Gull server automaticaly run `build.sh`. Test that everything works.
-9) Post your changes to `master`. [Detailed instruction](https://github.com/geodynamics/specfem3d/wiki/Merging-Development-Branches-into-Master)
+
+## Merge to master.
+
+[Detailed instruction](https://github.com/geodynamics/specfem3d/wiki/Merging-Development-Branches-into-Master)
+
+1) Check that ewerything is commited and ready:
 ```
+git status
 git fetch -a
-git status # kontrola, že jsem ve větvy develop, vše commintuto, local a ukuk sedí.
+```
+2) Merge develop to master
+```
 git checkout UKUK-Repository-Dept/master
 git merge UKUK-Repository-Dept/develop
 git push UKUK-Repository-Dept master
 ```
-10) Run `./build.sh` on dodo.
+3) Run `./build.sh` on dodo.
