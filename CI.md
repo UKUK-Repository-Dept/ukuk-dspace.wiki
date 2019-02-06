@@ -45,7 +45,7 @@ git fetch -a
 ```
 2) Merge develop to master
 ```
-git checkout -b UKUK-Repository-Dept/master #ignore detach HEAD
+git checkout -b UKUK-Repository-Dept/master
 git merge UKUK-Repository-Dept/develop
 git commit -a
 git push UKUK-Repository-Dept master
