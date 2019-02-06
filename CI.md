@@ -49,9 +49,9 @@ cd ukuk-dspace/
 
 1) Check that ewerything is commited and ready:
 ```
-git status 
+git status
 git checkout master
-git pull
+git pull -a
 ```
 2) Merge develop to master
 ```
