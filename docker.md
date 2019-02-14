@@ -18,6 +18,7 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 * [general Dockerfile doc](https://docs.docker.com/engine/reference/builder/)
 * [maven oficial Dockerfile](https://github.com/carlossg/docker-maven/blob/05f4802aa5c253dcf75fe967c6f45b3fb1e2f26e/jdk-7-alpine/Dockerfile)
 * TODO zdrojaky strčit do source složky a věci pro docker mít bokem
+* [podman instalation on centOS](https://developers.redhat.com/blog/2018/08/29/intro-to-podman/)
 
 # Start 
 ```
