@@ -9,7 +9,8 @@ sudo usermod -aG docker $USER
 When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com/how-to-clear-the-sssd-cache-in-linux/) helps.
 
 # Tutorials & TODO
-* [dspace 6 -dev](https://github.com/DSpace-Labs/dspace-dev-docker)
+* [dspace 6](https://github.com/DSpace/DSpace/blob/master/Dockerfile.jdk8)
+[dspace 6 -dev](https://github.com/DSpace-Labs/dspace-dev-docker)
 * [fix building](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
 * [Search engine - solr](https://wiki.duraspace.org/display/DSPACE/Solr)
 * [copy vs mount](https://forums.docker.com/t/best-practices-for-getting-code-into-a-container-git-clone-vs-copy-vs-data-container/4077/2) ADD vs VOLUME
