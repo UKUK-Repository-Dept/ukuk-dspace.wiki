@@ -21,8 +21,9 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 [dspace 6 - simle blog](https://wiki.duraspace.org/display/~terrywbrady/Building+and+Running+DSpace+in+Docker)
 [dspace 6 -dev](https://github.com/DSpace-Labs/dspace-dev-docker)
 * Extra:
-[Search engine - solr](https://wiki.duraspace.org/display/DSPACE/Solr) 
-[maven oficial Dockerfile](https://github.com/carlossg/docker-maven/blob/05f4802aa5c253dcf75fe967c6f45b3fb1e2f26e/jdk-7-alpine/Dockerfile)
+[solr](https://wiki.duraspace.org/display/DSPACE/Solr) 
+[maven](https://github.com/carlossg/docker-maven/blob/05f4802aa5c253dcf75fe967c6f45b3fb1e2f26e/jdk-7-alpine/Dockerfile)
+[ant](https://wiki.duraspace.org/display/DSDOC5x/Ant+targets+and+options)
 
 ## TODO: 
 * [fix building](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
