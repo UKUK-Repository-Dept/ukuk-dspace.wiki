@@ -17,7 +17,8 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 * Podman:
 [instalation on centOS](https://developers.redhat.com/blog/2018/08/29/intro-to-podman/)
 * Dspace dockers: 
-[dspace 6](https://github.com/DSpace/DSpace/blob/master/Dockerfile.jdk8)
+[dspace 6 - oficial](https://github.com/DSpace/DSpace/blob/master/Dockerfile.jdk8)
+[dspace 6 - simle blog](https://wiki.duraspace.org/display/~terrywbrady/Building+and+Running+DSpace+in+Docker)
 [dspace 6 -dev](https://github.com/DSpace-Labs/dspace-dev-docker)
 * Extra:
 [Search engine - solr](https://wiki.duraspace.org/display/DSPACE/Solr) 
