@@ -8,18 +8,24 @@ sudo usermod -aG docker $USER
 ```
 When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com/how-to-clear-the-sssd-cache-in-linux/) helps.
 
-# Tutorials & TODO
-* [dspace 6](https://github.com/DSpace/DSpace/blob/master/Dockerfile.jdk8)
+# Tutorials & links
+* Docker:
+[docker tutorial](https://docs.docker.com/get-started/)
+[add user alpine](https://github.com/figaw/alpine-git-clone/blob/master/Dockerfile)
+[general Dockerfile doc](https://docs.docker.com/engine/reference/builder/)
+[copy vs mount](https://forums.docker.com/t/best-practices-for-getting-code-into-a-container-git-clone-vs-copy-vs-data-container/4077/2) ADD vs VOLUME
+* Podman:
+[instalation on centOS](https://developers.redhat.com/blog/2018/08/29/intro-to-podman/)
+* Dspace dockers: 
+[dspace 6](https://github.com/DSpace/DSpace/blob/master/Dockerfile.jdk8)
 [dspace 6 -dev](https://github.com/DSpace-Labs/dspace-dev-docker)
+* Extra:
+[Search engine - solr](https://wiki.duraspace.org/display/DSPACE/Solr) 
+[maven oficial Dockerfile](https://github.com/carlossg/docker-maven/blob/05f4802aa5c253dcf75fe967c6f45b3fb1e2f26e/jdk-7-alpine/Dockerfile)
+
+## TODO: 
 * [fix building](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
-* [Search engine - solr](https://wiki.duraspace.org/display/DSPACE/Solr)
-* [copy vs mount](https://forums.docker.com/t/best-practices-for-getting-code-into-a-container-git-clone-vs-copy-vs-data-container/4077/2) ADD vs VOLUME
-* [docker tutorial](https://docs.docker.com/get-started/)
-* [add user alpine](https://github.com/figaw/alpine-git-clone/blob/master/Dockerfile)
-* [general Dockerfile doc](https://docs.docker.com/engine/reference/builder/)
-* [maven oficial Dockerfile](https://github.com/carlossg/docker-maven/blob/05f4802aa5c253dcf75fe967c6f45b3fb1e2f26e/jdk-7-alpine/Dockerfile)
-* TODO zdrojaky strčit do source složky a věci pro docker mít bokem
-* [podman instalation on centOS](https://developers.redhat.com/blog/2018/08/29/intro-to-podman/)
+* zdrojaky strčit do source složky a věci pro docker mít bokem
 
 # Start 
 ```
