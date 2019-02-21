@@ -37,3 +37,8 @@ docker build . --tag=dspace -f Dockerfile && docker run -p 4000:80 dspace
 docker exec -i -t ukuk-dspace_dspace_1 /bin/bash
 
 ```
+
+test database connected:
+```
+netstat -plunt |grep postmaster
+```
