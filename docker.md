@@ -36,6 +36,8 @@ docker run ukuk-dspace_dspace-dev
 docker build . --tag=dspace -f Dockerfile && docker run -p 4000:80 dspace
 docker exec -i -t ukuk-dspace_dspace_1 /bin/bash
 
+podman build . --tag=dspace_a -f Dockerfile --name=dspace_a
+podman container ls -a
 ```
 clear file
 `docker image prune -a`
