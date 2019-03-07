@@ -16,6 +16,7 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 [copy vs mount](https://forums.docker.com/t/best-practices-for-getting-code-into-a-container-git-clone-vs-copy-vs-data-container/4077/2) ADD vs VOLUME
 * Podman:
 [instalation on centOS](https://developers.redhat.com/blog/2018/08/29/intro-to-podman/)
+[podman-compose](https://github.com/containers/libpod/issues/341)
 * Dspace dockers: 
 [dspace 6 - oficial](https://github.com/DSpace/DSpace/blob/master/Dockerfile.jdk8)
 [dspace 6 - simle blog](https://wiki.duraspace.org/display/~terrywbrady/Building+and+Running+DSpace+in+Docker)
