@@ -13,10 +13,14 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 [docker tutorial](https://docs.docker.com/get-started/)
 [add user alpine](https://github.com/figaw/alpine-git-clone/blob/master/Dockerfile)
 [general Dockerfile doc](https://docs.docker.com/engine/reference/builder/)
-[copy vs mount](https://forums.docker.com/t/best-practices-for-getting-code-into-a-container-git-clone-vs-copy-vs-data-container/4077/2) ADD vs VOLUME
+[copy vs mount](https://forums.docker.com/t/best-practices-for-getting-code-into-a-container-git-clone-vs-copy-vs-data-container/4077/2)
+[wait-healthcheck](https://docs.docker.com/compose/compose-file/#/healthcheck)
+[networks](https://docs.docker.com/compose/networking/)
+
+
 * Podman:
-[instalation on centOS](https://developers.redhat.com/blog/2018/08/29/intro-to-podman/)
-[podman-compose](https://github.com/containers/libpod/issues/341)
+[istalation on centOS](https://developers.redhat.com/blog/2018/08/29/intro-to-podman/)
+
 * Dspace dockers: 
 [dspace 6 - oficial](https://github.com/DSpace/DSpace/blob/master/Dockerfile.jdk8)
 [dspace 6 - simle blog](https://wiki.duraspace.org/display/~terrywbrady/Building+and+Running+DSpace+in+Docker)
