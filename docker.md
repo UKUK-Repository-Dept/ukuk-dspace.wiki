@@ -36,14 +36,18 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 * zdrojaky strčit do source složky a věci pro docker mít bokem
 
 # Start 
+old:
 ```
 docker-compose up -d
 docker run ukuk-dspace_dspace-dev
 docker build . --tag=dspace -f Dockerfile && docker run -p 4000:80 dspace
 docker exec -i -t ukuk-dspace_dspace_1 /bin/bash
-
+```
+new:
+```
 docker build . --tag=dspace -f Dockerfile 
 docker run -it --name dspace e18e0bcbda6b bash #id je na konci buildu
+docker run -e HUI=tralala -it 8de73f44baaf  bash  #předání systémové proměné
 
 podman build . --tag=dspace_a -f Dockerfile --name=dspace_a
 podman container ls -a
