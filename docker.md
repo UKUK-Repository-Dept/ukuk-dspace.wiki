@@ -48,6 +48,7 @@ new:
 docker build . --tag=dspace -f Dockerfile 
 docker run -it --name dspace e18e0bcbda6b bash #id je na konci buildu
 docker run -e HUI=tralala -it 8de73f44baaf  bash  #předání systémové proměné
+docker run -v /opt/dspace/assetstore:/opt/dspace/assetstore -it 8de73f44baaf  bash #nasdílení adresáře
 
 podman build . --tag=dspace_a -f Dockerfile --name=dspace_a
 podman container ls -a
