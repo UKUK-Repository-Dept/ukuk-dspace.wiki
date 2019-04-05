@@ -1,7 +1,7 @@
 # Preparation
 
 ```
-sudo dnf udpate
+sudo dnf update
 sudo dnf install docker docker-compose
 sudo groupadd docker
 sudo usermod -aG docker $USER
