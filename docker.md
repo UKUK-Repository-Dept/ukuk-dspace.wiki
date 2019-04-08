@@ -9,6 +9,10 @@ sudo usermod -aG docker $USER
 When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com/how-to-clear-the-sssd-cache-in-linux/) helps.
 
 # Tutorials & links
+* Oficial:
+[tutorial](https://duraspace.zoom.us/recording/play/SNJbrocxfH8CjHjAAxRufBztIVNUR7jG_AmwR6Box0ErrK7cr6BXyWNLz3nfpijy?continueMode=true)
+[git](https://github.com/DSpace-Labs/DSpace-Docker-Images)
+[slack](https://dspace-org.slack.com/?redir=%2Fmessages%2FC9YD42PV3)
 * Docker:
 [docker tutorial](https://docs.docker.com/get-started/)
 [add user alpine](https://github.com/figaw/alpine-git-clone/blob/master/Dockerfile)
