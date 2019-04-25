@@ -27,42 +27,9 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 * Podman:
 [istalation on centOS](https://developers.redhat.com/blog/2018/08/29/intro-to-podman/)
 
-* Dspace dockers: 
-[dspace 6 - oficial](https://github.com/DSpace/DSpace/blob/master/Dockerfile.jdk8)
-[dspace 6 - simle blog](https://wiki.duraspace.org/display/~terrywbrady/Building+and+Running+DSpace+in+Docker)
-[dspace 6 -dev](https://github.com/DSpace-Labs/dspace-dev-docker)
-* Extra:
-[solr](https://wiki.duraspace.org/display/DSPACE/Solr) 
-[maven](https://github.com/carlossg/docker-maven/blob/05f4802aa5c253dcf75fe967c6f45b3fb1e2f26e/jdk-7-alpine/Dockerfile)
-[ant](https://wiki.duraspace.org/display/DSDOC5x/Ant+targets+and+options)
+* Dspace
+[oficial](https://github.com/DSpace-Labs/DSpace-Docker-Images/blob/master/documentation/run.DSpace7.md)
 
-## TODO: 
-* [fix building](https://github.com/DSpace/DSpace/tree/dspace-5_x/dspace-xmlui-mirage2)
-* zdrojaky strčit do source složky a věci pro docker mít bokem
+### Migration
 
-# Start 
-old:
-```
-docker-compose up -d
-docker run ukuk-dspace_dspace-dev
-docker build . --tag=dspace -f Dockerfile && docker run -p 4000:80 dspace
-docker exec -i -t ukuk-dspace_dspace_1 /bin/bash
-```
-new:
-```
-docker build . --tag=dspace -f Dockerfile 
-docker run -it --name dspace e18e0bcbda6b bash #id je na konci buildu
-docker run -e HUI=tralala -it 8de73f44baaf  bash  #předání systémové proměné
-docker run -v /opt/dspace/assetstore:/opt/dspace/assetstore -it 8de73f44baaf  bash #nasdílení adresáře
-docker run --name dbpostgres -e POSTGRES_USER=dspace -e  POSTGRES_PASSWORD=dspace -e POSTGRES_DB=dspace postgres
-
-podman build . --tag=dspace_a -f Dockerfile --name=dspace_a
-podman container ls -a
-```
-clear file
-`docker image prune -a`
-
-test database connected:
-```
-netstat -plunt |grep postmaster
-```
+1. [export AIP](https://wiki.duraspace.org/display/DSDOC5x/Importing+and+Exporting+Content+via+Packages)
