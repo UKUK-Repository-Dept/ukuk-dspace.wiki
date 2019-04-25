@@ -32,4 +32,4 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 
 ### Migration
 
-1. [export AIP](https://wiki.duraspace.org/display/DSDOC5x/Importing+and+Exporting+Content+via+Packages)
+1. [export AIP](https://wiki.duraspace.org/display/DSDOC5x/AIP+Backup+and+Restore)
