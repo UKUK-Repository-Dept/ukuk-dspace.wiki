@@ -37,7 +37,7 @@ vim -p /opt/dspace/log/*$(date +%F)*
 
 #### gull
 ```
-vi -p /var/log/tomcat-dspace/*$(date +%F)*
+vi -p /var/log/tomcat/*$(date +%F)*
 vi -p /opt/dspace/log/*$(date +%F)*
 ```
 
