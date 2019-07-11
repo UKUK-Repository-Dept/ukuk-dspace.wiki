@@ -33,7 +33,13 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 ### Migration
 
 1. [export AIP](https://wiki.duraspace.org/display/DSDOC5x/AIP+Backup+and+Restore)
+All at one (fails)
 ```
 /opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip
 
 ```
+One of [comunities](https://gull.is.cuni.cz/rest/communities)
+```
+HANDLE="13" && /opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i ${HANDLE}  ${HANDLE}-aip.zip
+```
+
