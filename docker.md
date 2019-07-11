@@ -40,6 +40,8 @@ All at one (fails)
 ```
 One of [comunities](https://gull.is.cuni.cz/rest/communities)
 ```
-HANDLE="13" && /opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i ${HANDLE}  ${HANDLE}-aip.zip
+python3 source/digitoolTOdspace.py dspace listCommunities
+MORE= ...
+for HANDLE in $MORE;  do  /opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i ${HANDLE}  ${HANDLE}-aip.zip ; done
 ```
 
