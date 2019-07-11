@@ -34,5 +34,6 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 
 1. [export AIP](https://wiki.duraspace.org/display/DSDOC5x/AIP+Backup+and+Restore)
 ```
-/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip
+/opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip
+
 ```
