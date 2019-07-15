@@ -44,7 +44,7 @@ docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
 
 [export AIP](https://wiki.duraspace.org/display/DSDOC5x/AIP+Backup+and+Restore)
 * export all on gull `/opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip` [slepá cesta](http://dspace.2283337.n4.nabble.com/Is-Bitstream-sequence-id-supposed-to-be-unique-per-Bundle-or-per-Item-tt3937626.html)
-
+* export all on dodo `/opt/dspace/bin/dspace packager -d -a -t AIP -e jitka.novotna@ruk.cuni.cz -i 20.500.11956/0  sitewide-aip.zip`
 * look to datebase `psql -d dspace -U dspace`
 
 * export each [comunities](https://gull.is.cuni.cz/rest/communities)
