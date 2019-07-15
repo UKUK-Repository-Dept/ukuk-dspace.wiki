@@ -47,3 +47,4 @@ docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
 * gull `/opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip` 
 * dodo `/opt/dspace/bin/dspace packager -d -a -t AIP -e jitka.novotna@ruk.cuni.cz -i 20.500.11956/0  sitewide-aip.zip`
 
+`scp -r novotj@gull.is.cuni.cz:/opt/dspace/jitka-testy .`
