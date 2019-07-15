@@ -36,6 +36,9 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 cd git/DSpace-Docker-Images/docker-compose-files/dspace-compose/
 docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
 ```
+- [http://localhost:8080/spring-rest](http://localhost:8080/spring-rest)
+- [http://localhost:3000](http://localhost:3000)
+
 
 ### Migration
 
