@@ -48,6 +48,7 @@ docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
 /opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip
 psql -d dspace -U dspace
 ```
+slepé cesty [sequence_id](http://dspace.2283337.n4.nabble.com/Is-Bitstream-sequence-id-supposed-to-be-unique-per-Bundle-or-per-Item-tt3937626.html)
 
 * export each [comunities](https://gull.is.cuni.cz/rest/communities)
 ```
