@@ -28,7 +28,8 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 [istalation on centOS](https://developers.redhat.com/blog/2018/08/29/intro-to-podman/)
 
 * Dspace
-[oficial](https://github.com/DSpace-Labs/DSpace-Docker-Images/blob/master/documentation/run.DSpace7.md)
+[oficial docker](https://github.com/DSpace-Labs/DSpace-Docker-Images/blob/master/documentation/run.DSpace7.md)
+[slack](https://dspace-org.slack.com/messages/C9YD42PV3/)
 
 ### Testing
 
