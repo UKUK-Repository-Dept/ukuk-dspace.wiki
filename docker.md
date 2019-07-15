@@ -46,7 +46,9 @@ docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
 * export all (fails)
 ```
 /opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip
+psql -d dspace -U dspace
 ```
+
 * export each [comunities](https://gull.is.cuni.cz/rest/communities)
 ```
 python3 source/digitoolTOdspace.py dspace listCommunities
