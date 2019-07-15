@@ -30,15 +30,21 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 * Dspace
 [oficial](https://github.com/DSpace-Labs/DSpace-Docker-Images/blob/master/documentation/run.DSpace7.md)
 
+### Testing
+
+```
+cd git/DSpace-Docker-Images/docker-compose-files/dspace-compose/
+docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
+```
+
 ### Migration
 
-1. [export AIP](https://wiki.duraspace.org/display/DSDOC5x/AIP+Backup+and+Restore)
-All at one (fails)
+[export AIP](https://wiki.duraspace.org/display/DSDOC5x/AIP+Backup+and+Restore)
+* export all (fails)
 ```
 /opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip
-
 ```
-One of [comunities](https://gull.is.cuni.cz/rest/communities)
+* export each [comunities](https://gull.is.cuni.cz/rest/communities)
 ```
 python3 source/digitoolTOdspace.py dspace listCommunities
 MORE= ...
