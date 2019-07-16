@@ -44,7 +44,16 @@ docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
 ### Migration
 
 [export AIP](https://wiki.duraspace.org/display/DSDOC5x/AIP+Backup+and+Restore)
-* gull `/opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip` 
-* dodo `/opt/dspace/bin/dspace packager -d -a -t AIP -e jitka.novotna@ruk.cuni.cz -i 20.500.11956/0  sitewide-aip.zip`
+gull 
+```
+cd ~/jitka-testy
+/opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip
+scp -r novotj@gull.is.cuni.cz:/opt/dspace/jitka-testy .
+zip -r gull.zip jitka-testy/
+```
+dodo (dojde velikost java heap!) 
+```
+/opt/dspace/bin/dspace packager -d -a -t AIP -e jitka.novotna@ruk.cuni.cz -i 20.500.11956/0  sitewide-aip.zip
+```
 
 `scp -r novotj@gull.is.cuni.cz:/opt/dspace/jitka-testy .`
