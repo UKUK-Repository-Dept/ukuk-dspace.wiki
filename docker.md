@@ -44,7 +44,7 @@ docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
 ### Migration
 
 [export AIP](https://wiki.duraspace.org/display/DSDOC5x/AIP+Backup+and+Restore)
-
+[use AIP?](https://github.com/DSpace-Labs/DSpace-Docker-Images/blob/master/documentation/run.CommonTasks.md#create-a-dspace-instance-with-different-aip-content)
 ##### gull 
 ```
 cd ~/jitka-testy
