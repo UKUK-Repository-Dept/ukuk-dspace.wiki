@@ -34,6 +34,7 @@ When I see trouble with usermod, [clearing sssd cache](https://www.rootusers.com
 ### Testing
 
 ```
+sudo setenforce 0 #temporaly disable selinux
 cd git/DSpace-Docker-Images/docker-compose-files/dspace-compose/
 docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
 ```
@@ -52,6 +53,8 @@ cd ~/jitka-testy
 scp -r novotj@gull.is.cuni.cz:/opt/dspace/jitka-testy .
 zip -r gull.zip jitka-testy/
 sudo setenforce 0 #temporaly disable selinux
+cd git/DSpace-Docker-Images/docker-compose-files/dspace-compose/
+
 docker logs -f dspace
 ```
 
