@@ -51,7 +51,10 @@ cd ~/jitka-testy
 /opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip
 scp -r novotj@gull.is.cuni.cz:/opt/dspace/jitka-testy .
 zip -r gull.zip jitka-testy/
+sudo setenforce 0 #temporaly disable selinux
+docker logs -f dspace
 ```
+
 
 ##### dodo 
 (dojde velikost java heap!) 
