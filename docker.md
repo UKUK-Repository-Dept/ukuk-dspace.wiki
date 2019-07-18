@@ -55,6 +55,10 @@ zip -r gull.zip jitka-testy/
 sudo setenforce 0 #temporaly disable selinux
 cd git/DSpace-Docker-Images/docker-compose-files/dspace-compose/
 
+docker volume rm d7_assetstore d7_pgdata d7_solr_authority d7_solr_oai d7_solr_search d7_solr_statistics
+? export SKIPAIP=~/dspace/gull.zip
+? docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up
+
 docker logs -f dspace
 ```
 
