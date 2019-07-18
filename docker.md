@@ -45,7 +45,7 @@ docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
 ### Migration
 
 [export AIP](https://wiki.duraspace.org/display/DSDOC5x/AIP+Backup+and+Restore)
-[use AIP?](https://github.com/DSpace-Labs/DSpace-Docker-Images/blob/master/documentation/run.CommonTasks.md#create-a-dspace-instance-with-different-aip-content)
+[use AIP](https://github.com/DSpace-Labs/DSpace-Docker-Images/blob/master/documentation/run.CommonTasks.md#create-a-dspace-instance-with-different-aip-content)
 
 ##### gull 
 ```
@@ -68,8 +68,8 @@ sudo setenforce 0 #temporaly disable selinux
 cd git/DSpace-Docker-Images/docker-compose-files/dspace-compose/
 
 docker volume rm d7_assetstore d7_pgdata d7_solr_authority d7_solr_oai d7_solr_search d7_solr_statistics
-? export SKIPAIP=~/dspace/gull.zip
-? docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up
+export AIPZIP=~/dspace/gull.zip
+docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up
 
 docker logs -f dspace
 ```
