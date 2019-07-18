@@ -46,10 +46,22 @@ docker-compose -p d7 -f docker-compose.yml -f d7.override.yml up -d
 
 [export AIP](https://wiki.duraspace.org/display/DSDOC5x/AIP+Backup+and+Restore)
 [use AIP?](https://github.com/DSpace-Labs/DSpace-Docker-Images/blob/master/documentation/run.CommonTasks.md#create-a-dspace-instance-with-different-aip-content)
+
 ##### gull 
 ```
 cd ~/jitka-testy
 /opt/dspace/bin/dspace packager -d -a -t AIP -e jitkaucw@gmail.com -i 123456789/0  sitewide-aip.zip
+```
+
+
+##### dodo 
+(dojde velikost java heap!) 
+```
+/opt/dspace/bin/dspace packager -d -a -t AIP -e jitka.novotna@ruk.cuni.cz -i 20.500.11956/0  sitewide-aip.zip
+```
+
+##### moshua
+```
 scp -r novotj@gull.is.cuni.cz:/opt/dspace/jitka-testy .
 zip -r gull.zip jitka-testy/
 sudo setenforce 0 #temporaly disable selinux
@@ -61,12 +73,3 @@ docker volume rm d7_assetstore d7_pgdata d7_solr_authority d7_solr_oai d7_solr_s
 
 docker logs -f dspace
 ```
-
-
-##### dodo 
-(dojde velikost java heap!) 
-```
-/opt/dspace/bin/dspace packager -d -a -t AIP -e jitka.novotna@ruk.cuni.cz -i 20.500.11956/0  sitewide-aip.zip
-```
-
-`scp -r novotj@gull.is.cuni.cz:/opt/dspace/jitka-testy .`
