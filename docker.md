@@ -61,3 +61,11 @@ export AIPZIP=~/dspace/gull.zip
 
 docker logs -f dspace
 ```
+
+TODO
+```
+dspace            | mkdir: cannot create directory ‘/dspace/upload’: File exists
+dspace            | /tmp/aip-dir
+dspace            | unzip:  cannot find or open aip.zip, aip.zip.zip or aip.zip.ZIP.
+dspace            | Beginning replacement process...
+```
