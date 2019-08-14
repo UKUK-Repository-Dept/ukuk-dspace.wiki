@@ -7,10 +7,13 @@ git rebase remotes/upstream/dspace-5.10
 
 about [rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 
+done:
 1. oficial 5.6 to git branch fromOficial `git checkout -b fromOficial 0372415`
-2. shibullet module
-3. 'temporlly' module
 4. cuni visual
+2. shibullet module
+
+todo
+3. 'temporlly' module
 5. language file
 6. move to 5.7 and write documentation
 7. rename branch to develop
