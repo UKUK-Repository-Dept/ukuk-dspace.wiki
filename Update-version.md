@@ -12,7 +12,8 @@ done:
 4. cuni visual
 2. shibullet module
 
-todo
+[get files](https://stackoverflow.com/questions/31443727/git-how-to-list-all-files-that-have-not-been-changed-since-a-certain-date)
+todo:
 3. 'temporlly' module
 5. language file
 6. move to 5.7 and write documentation
