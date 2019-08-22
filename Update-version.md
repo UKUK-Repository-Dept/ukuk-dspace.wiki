@@ -11,4 +11,6 @@ about [rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 
 ```
 find -maxdepth 1 ! -name zaloha ! -name DSpace ! -name . -exec rm -rfv {} \;
+diff -rq -x .git DSpace/ zaloha/
+
 ```
