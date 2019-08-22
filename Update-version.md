@@ -10,5 +10,5 @@ about [rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 ```git checkout --ours```
 
 ```
-find -maxdepth 1 ! -name zaloha ! -name DSpace ! -name . -exec rm -rfv {} \
+find -maxdepth 1 ! -name zaloha ! -name DSpace ! -name . -exec rm -rfv {} \;
 ```
