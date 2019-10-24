@@ -73,7 +73,5 @@ JAVA_OPTS="-Xmx1024m -Dfile.encoding=UTF-8" bin/dspace cleanup -v
 ```
 psql -c "select internal_id from bitstream where deleted=false" > existing_bitstreams
 for FILE in `find assetstore/ -type f -printf "%f\n"`; do grep -q $FILE existing_bitstreams || echo $FILE; done > assets_without_database
-TODO
-```
-
+while read internal_id; do rm /opt/dspace/assetstore/${internal_id:0:2}/${internal_id:2:2}/${internal_id:4:2}/$internal_id; done < assets_without_database 
 ```
