@@ -64,3 +64,16 @@ Jitka's hint:
 ```
 sudo cp ~/git/ukuk-dspace/dspace-api/src/main/java/org/dspace/ctask/general/ExtendMetadata.java /opt/dspace.build/dspace-api/src/main/java/org/dspace/ctask/general/
 ```
+### Cleanup
+```
+JAVA_OPTS="-Xmx1024m -Dfile.encoding=UTF-8" bin/dspace cleanup -v
+```
+(basic fix)[https://jira.duraspace.org/browse/DS-4366?page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel&focusedCommentId=63370]
+
+```
+psql -c "select internal_id from bitstream where deleted=false" > existing_bitstreams
+for FILE in `find assetstore/ -type f -printf "%f\n"`; do grep -q $FILE existing_bitstreams || echo $FILE; done > assets_without_database
+TODO
+```
+
+```
