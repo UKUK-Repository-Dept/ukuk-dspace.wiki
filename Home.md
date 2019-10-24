@@ -68,7 +68,9 @@ sudo cp ~/git/ukuk-dspace/dspace-api/src/main/java/org/dspace/ctask/general/Exte
 ```
 JAVA_OPTS="-Xmx1024m -Dfile.encoding=UTF-8" bin/dspace cleanup -v
 ```
-(basic fix)[https://jira.duraspace.org/browse/DS-4366?page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel&focusedCommentId=63370]
+(basic fix)[https://jira.duraspace.org/brow/DS-4366?page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel&focusedCommentId=63370]
+
+`du -h --max-depth=0 /opt/dspace/assetstore`
 
 ```
 psql -c "select internal_id from bitstream where deleted=false" > existing_bitstreams
