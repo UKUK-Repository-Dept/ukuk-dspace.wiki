@@ -72,8 +72,21 @@ JAVA_OPTS="-Xmx1024m -Dfile.encoding=UTF-8" bin/dspace cleanup -v
 
 `du -h --max-depth=0 /opt/dspace/assetstore`
 
+write all bitstearm mentioned in database:
 ```
 psql -c "select internal_id from bitstream where deleted=false" > existing_bitstreams
+```
+
+filter those who are not in assetstore
+```
 for FILE in `find assetstore/ -type f -printf "%f\n"`; do grep -q $FILE existing_bitstreams || echo $FILE; done > assets_without_database
+```
+counst size of them
+```
+while read internal_id; do du /opt/dspace/assetstore/${internal_id:0:2}/${internal_id:2:2}/${internal_id:4:2}/$internal_id; done < assets_without_database | cut -f1 | awk '{ sum += $1; } END { print sum; }' "$@"
+```
+
+delete them:
+```
 while read internal_id; do rm /opt/dspace/assetstore/${internal_id:0:2}/${internal_id:2:2}/${internal_id:4:2}/$internal_id; done < assets_without_database 
 ```
