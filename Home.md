@@ -79,7 +79,7 @@ psql -c "select internal_id from bitstream where deleted=false" > existing_bitst
 
 filter those who are not in assetstore
 ```
-for FILE in `find assetstore/ -type f -printf "%f\n"`; do grep -q $FILE existing_bitstreams || echo $FILE; done > assets_without_database
+for FILE in `find /opt/dspace/assetstore/ -type f -printf "%f\n"`; do grep -q $FILE existing_bitstreams || echo $FILE; done > assets_without_database
 ```
 counst size of them
 ```
