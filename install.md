@@ -93,7 +93,7 @@ DROP DATABASE dspace;
 ```
 
 #### Import database:
-As user dspace on localhost:
+As user dspace on localhost (this won't work if you delete database in previous step):
 ```
 psql --set ON_ERROR_STOP=on dspace < /tmp/dump
 ```
