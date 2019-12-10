@@ -2,7 +2,7 @@
 
 ## Helpdesk item copy requests
 
-This feature can be enabled by:
+This feature can be enabled by (according to [DSpace documentation](https://wiki.lyrasis.org/dsdoc6x/using-dspace/authentication-and-authorization/request-a-copy)):
 
 1. commenting out the following line in `dspace/config/spring/api/requestitem.xml`:
  
