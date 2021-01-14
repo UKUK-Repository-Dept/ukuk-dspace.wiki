@@ -1,6 +1,6 @@
 # SOLR example queries
 
-## Number of items by of specific dc.type
+## Number of items by specific dc.type
 
 ### SOLR web admin query params
 
