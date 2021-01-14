@@ -1,6 +1,6 @@
 ## Connecting to SOLR
 
-To access DSpace SOLR index, one must follow instructions provided in [DSpace offical documentation](https://wiki.lyrasis.org/display/DSPACE/Solr#Solr-ConnectingtoSolr)
+To access DSpace SOLR index, one must follow instructions provided in [DSpace offical documentation](https://wiki.lyrasis.org/display/DSPACE/Solr#Solr-ConnectingtoSolr).
 
 ## SOLR example queries
 
