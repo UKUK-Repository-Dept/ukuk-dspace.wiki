@@ -4,14 +4,6 @@
 
 ### SOLR web admin query params
 
-#### q
-
-`search.resourcetype:2 AND dc.type:"diplomová práce"`
-
-#### start, rows
-
-`rows=0`
-
-#### fl
-
-`fl=numFound`
+`q`: `search.resourcetype:2 AND dc.type:"[your-document-type]"`
+`rows`: `0`
+`fl`: `numFound`
